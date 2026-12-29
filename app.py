@@ -8,7 +8,7 @@ from billing import calculate_bill, get_category
 from database import add_record, get_all_records, initialize_database, search_records , delete_record_by_customer_id
 
 st.set_page_config(
-    page_title="Electricity Billing & Consumption Analysis",
+    page_title="Electricity Billing & Consumption Analysis by Atanu",
     page_icon="⚡",
     layout="wide",
 )
