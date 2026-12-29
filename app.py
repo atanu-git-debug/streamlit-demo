@@ -8,7 +8,7 @@ from billing import calculate_bill, get_category
 from database import add_record, get_all_records, initialize_database, search_records , delete_record_by_customer_id
 
 st.set_page_config(
-    page_title="Electricity Billing & Consumption Analysis by Atanu",
+    page_title="Electricity Billing & Consumption Analysis ",
     page_icon="⚡",
     layout="wide",
 )
@@ -16,7 +16,7 @@ st.set_page_config(
 # Create the SQLite table automatically when the app starts.
 initialize_database()
 
-st.title("⚡ Electricity Billing & Consumption Analysis System")
+st.title("⚡ Electricity Billing & Consumption Analysis System by Atanu")
 st.caption(
     "Slab rates: 0–100 @ Rs. 5 | 101–200 @ Rs. 7 | 200+ @ Rs. 10 "
     "| Meter Charge: Rs. 50"
